@@ -1,3 +1,5 @@
+
+
 # Caltech's functions for data extraction
 
 Extracts all images and annotations of the (Caltech/INRIA/Tud-Brussels/ETH/Daimler) Pedestrian dataset from data files with the `.vbb` format into `.jpg` and `.txt` files, respectively.
@@ -23,6 +25,6 @@ Current available datasets for extraction:
 - Daimler Pedestrian
 
 
-## Disclamer
+## Disclaimer
 
 This code has been adapted from pdollar's [toolbox](https://github.com/pdollar/toolbox) and [evaluation code](http://www.vision.caltech.edu/Image_Datasets/CaltechPedestrians/code/code3.2.1.zip).
